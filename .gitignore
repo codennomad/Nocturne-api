@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+out/
+.next/
+
+# Test coverage
+coverage/
+
+# File-based storage — user-written pages, uploaded images (NOT source)
+data/
+
+# Env (keep .env.example)
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+
+# TypeScript build info
+*.tsbuildinfo
+
+# Editor scratch / swap files
+*.tmp
+*.tmp.*
+*~
+
+# Local overrides
+*.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor directories
+.vscode/
+.idea/
+
+# Python (in case of tooling)
+__pycache__/
+.venv/
+venv/
